@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .cad-grid {
+    background-image: linear-gradient(to right, rgba(127, 140, 141, 0.1) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(127, 140, 141, 0.1) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .pitch-circle {
+    border: 1.5px dashed #7F8C8D;
+    border-radius: 50%;
+  }
+  .gear-tooth {
+    background: #B0B3B8;
+    border: 1.5px solid #1E1E1E;
+  }
+  .inspector-glass {
+    background: rgba(236, 236, 236, 0.92);
+    backdrop-filter: blur(8px);
+    border: 1px solid #7F8C8D;
+  }
+  .control-pill {
+    background: #F8F9FA;
+    border: 1px solid #D1D5DB;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  }
+}

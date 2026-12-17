@@ -1,0 +1,6 @@
+{
+  "name": "Gear CAD",
+  "description": "2D mechanical CAD gear simulator with precision kinematic transmission, interactive components, and CAD workspace controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
